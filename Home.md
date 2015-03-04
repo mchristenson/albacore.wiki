@@ -1,6 +1,15 @@
-Welcome to the Albacore wiki!
+## Welcome to the Albacore wiki!
 
-Albacore Features
+## Current Version: 0.0
+
+## In-Development: 1.0
+### Features:
 * Wave, Tide and Weather information on local surf spots
 * Driving Directions and Commute Times to local surf spots
 * Historical Analysis of local surf spots
+
+
+## Future Developments:
+* Configurable Settings Page
+* Scrollable Map View with Spots marked with POI pins
+* Clean, Animated UI
