@@ -3,6 +3,7 @@
 ## Current Version: 0.0
 
 ## In-Development: 1.0
+
 ### Features:
 * Wave, Tide and Weather information on local surf spots
 * Driving Directions and Commute Times to local surf spots
