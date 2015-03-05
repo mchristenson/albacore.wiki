@@ -12,4 +12,4 @@
 * Scrollable Map View with Spots marked with POI pins
 * Clean, Animated UI
 * Sunset/Sunrise and Civil Twilight Indicators 
-* Nearby Attractions
+* Nearby Attractions for Pre/Post Surf Activities
