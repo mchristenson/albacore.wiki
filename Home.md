@@ -8,9 +8,7 @@
 * Wave, Tide and Weather information on local surf spots
 * Driving Directions and Commute Times to local surf spots
 * Historical Analysis of local surf spots
-
-
-## Future Developments:
 * Configurable Settings Page
 * Scrollable Map View with Spots marked with POI pins
 * Clean, Animated UI
+* Sunset/Sunrise and Civil Twilight Indicators 
